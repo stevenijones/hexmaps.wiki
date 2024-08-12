@@ -4,21 +4,21 @@ Witness® is the industry-leading predictive simulation software brand. It is th
 
 Typically Witness is used in many areas of business, including:
 
-·Resource scheduling
+* ·Resource scheduling
 
-·Capital investment planning
+* ·Capital investment planning
 
-·Branch network rationalization
+* ·Branch network rationalization
 
-·Customer service improvement
+* ·Customer service improvement
 
-·Business process improvement
+* ·Business process improvement
 
-·Call center planning
+* ·Call center planning
 
-·Network planning
+* ·Network planning
 
-·Facility design and layout
+* ·Facility design and layout
 
  
 
